@@ -11,22 +11,22 @@ Researching in Robotics & Origami-based Structures
 
 What I'm Working On
 ------
-1. Thick-origami actuation with Hyundai Motor Company for deployable structures
-1. Robotics that combines materials, geometry, and intelligence
-1. RL-based control for humanoid locomotion (sim2real, privileged learning)
+1. Thick-origami actuation with **Hyundai Motor Company** for deployable structures
+1. Robotics that combines geometry and intelligence
+1. RL-based control for robot locomotion
 
 Most Recent Project
 ------
 
-Thick-origami actuation with Hyundai Motor Company for deployable structures
+Thick-origami actuation with **Hyundai Motor Company** for deployable structures
 
 More information on [Portfolio](https://toddjrdl.github.io/portfolio/)
 
 My Research Journey
 ------
-My path to robotics wasn't linear—I explored different domains to discover my true interests. I started with experimental work in H2ICE(Hydrogen Internal Combustion Engine) at SNUAL, analyzing hydrogen combustion data and supporting lab operations. This experience revealed my preference for **computational approaches** over hardware-intensive research.
+My path to robotics was not linear. Early experimental work on hydrogen combustion at SNUAL helped me realize that I am more drawn to computational modeling and control than hardware-heavy experimentation.
 
-This realization led me to pursue reinforcement learning and robotics at DYROS and STAR Lab, where I found my passion: **designing intelligent systems that understand and exploit their physical structure**. Whether training bipedal robots for adaptive locomotion or optimizing deployable origami mechanisms, I'm drawn to problems at the **intersection of geometry, control, and learning**.
+This insight led me to reinforcement learning and robotics at DYROS and STAR Lab, where I found my focus on systems that exploit their physical structure—from bipedal locomotion to deployable origami mechanisms—at the intersection of geometry, control, and learning.
 
 
 My Vision
