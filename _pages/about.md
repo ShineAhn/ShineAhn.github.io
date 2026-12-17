@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-Undergraduate Student at Seoul National University in Mechanical Engineering
+Undergraduate Student at Seoul National University in Mechanical Engineering<br/>
 Researching in Robotics & Origami-based Structures
 
 What I'm Working On
@@ -20,7 +20,7 @@ Most Recent Project
 
 Thick-origami actuation with **Hyundai Motor Company** for deployable structures
 
-More information on [Portfolio](https://toddjrdl.github.io/portfolio/)
+More information on [Portfolio](/portfolio/)
 
 My Research Journey
 ------
