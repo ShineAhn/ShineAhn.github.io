@@ -10,7 +10,9 @@ redirect_from:
 {% include base_path %}
 
 ## Education
-B.S. in Mechanical Engineering, Seoul National University, Feb. 2026(expected)
+M.S. in Mechanical Engineering – Research, Carnegie Mellon University, May 2028 (expected)
+
+B.S. in Mechanical Engineering, Seoul National University, Feb. 2026
  * Relevant Coursework: Introduction to Robotics, Machine Learning Fundamentals, Deep Learning(Graduate)
  * 18 months of military service included
 
@@ -19,32 +21,41 @@ B.S. in Mechanical Engineering, Seoul National University, Feb. 2026(expected)
 * Control for Transformative Architecture 
 
 ## Research Experience
-* December. 2024 – PRESENT: Research Intern at [STAR Lab](https://starlab.snu.ac.kr/)
+* Sep. 2026 – Present: Research Master's at [CMU MetaMobility Lab](https://metamobility.cmu.edu/)
+  * Advisor: Prof. Inseung Kang
+  * Developing reinforcement-learning-based human simulations to build digital twins of post-stroke patients.
+  * Researching hip exoskeleton control strategies to enhance locomotion performance in able-bodied users.
+
+* Dec. 2024 – Jul. 2026: Research Intern at [SNU Transformative Architecture Lab (STAR Lab)](https://starlab.snu.ac.kr/)
+  * Advisor: Prof. Jinkyu Yang
   * Hyundai Motor Company Sponsored Research Project
-  * Contributed to an industry-academic research initiative with Hyundai, focusing on actuation strategies for thick-panel origami structures. 
-  * Partial intellectual property co-owned with Hyundai.
+  * Contributed to an industry-academic initiative with Hyundai Motor Company on actuation strategies for thick-panel origami structures, validating a novel kinematic model for direct-drive crease actuation.
+  * Trained RL algorithms to optimize actuation sequences and designed/tested novel mechanisms.
 
-* July. 2025 – September.2025: Research Intern at [DYROS](http://dyros.snu.ac.kr/)
-  * Developed reinforcement learning pipeline for bipedal humanoid robot, TOCABI.
+* Jul. 2025 – Sep. 2025: Research Intern at [SNU Dynamic Robotic Systems Lab (DYROS)](http://dyros.snu.ac.kr/)
+  * Advisor: Prof. Jaeheung Park
+  * Developed a reinforcement learning pipeline for the bipedal humanoid robot TOCABI, focusing on reward shaping and privileged observation structuring.
 
-* June. 2024 – August. 2024: Research Intern at [SNUAL](http://snual.snu.ac.kr/)
-  * Supported experimental efforts to improve the thermal efficiency of H₂-ICEs through advanced fuel injection strategies.
+* Jun. 2024 – Aug. 2024: Research Intern at [SNU Automotive Laboratory (SNUAL)](http://snual.snu.ac.kr/)
+  * Advisor: Prof. Kyoungdoug Min
+  * Supported experiments to improve the thermal efficiency of H₂-ICEs via split fuel-injection strategies with hydrogen-specific injectors, optimizing combustion performance and reducing thermal losses.
 
 ## Projects
-- Auto-Balancing Suitcase (3- member team project)
-(July. 2025 – October.2025)
+- Auto-Balancing Suitcase (3-member team project)
+(Jul. 2025 – Oct. 2025)
   -	Designed suitcase with self-balancing wheelbase using load cells and Dynamixel motors.
   -	Built real-time control with Arduino + HX711 modules for weight sensing
   -	Simulation & Policy learning done using IsaacLab
 
-- Improving Dynamic 3D Gaussian Splatting SLAM for Robot Vision
-(Ongoing)
-  - Developing 3D scene reconstruction for robots in dynamic environments.
-  - Improving 3DGS-SLAM using generalized 3DGS combined.
+- Improving 3D Gaussian Splatting SLAM for Robot Vision (coursework project)
+(Sep. 2025 – Dec. 2025)
+  - Improved 3DGS SLAM for robots in dynamic environments using feed-forward 3DGS.
+  - Integrated CaRtGS with MVSplat.
 
 - Auxetic Structure Optimization for CrashBox	
-(April. 2024 – June. 2024)
+(Apr. 2024 – Jun. 2024)
   - Modeled auxetic unit cells and optimized their geometry using Grid Search, and FEA to maximize crash energy absorption.
+  - Validated designs on 3D-printed TPU prototypes, achieving up to 26.5% improvement in crash energy absorption.
   - Tools used: MATLAB, FEA, CMA-ES, 3D Printer
 
 
@@ -68,9 +79,10 @@ Honors / Awards
 
 Skills & Languages
 ======
- - Programming: C/C++, Python, MATLAB
- - Libraries/Software: ROS2, MuJoCo, PyTorch, Fusion 360, Arduino
- - Hardware Skills: 3D printing, Laser cutting, Arc Welding
+ - Robotics & AI: Reinforcement Learning (RL), SLAM, 3DGS, Kinematic Modeling, Computer Vision
+ - Programming & Frameworks: C/C++, Python, MATLAB, PyTorch, ROS2, MuJoCo, IsaacLab
+ - CAD & Simulation: SolidWorks, Fusion 360, FEA
+ - Embedded & Hardware: Arduino, Sensor Integration (Load Cell), 3D Printing, Laser Cutting, Arc Welding
  - Language: English(TOEFL iBT: 100 (R: 27, L: 28, S: 22, W: 23))
   
 

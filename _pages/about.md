@@ -1,19 +1,18 @@
 ---
 permalink: /
-title: "Welcome to SangUk Ahn(안상욱)'s Homepage :)"
+title: "Welcome to SangUk Ahn(안상욱)'s Homepage"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-Undergraduate Student at Seoul National University in Mechanical Engineering<br/>
-Researching in Robotics & Origami-based Structures
+Master's Student at Carnegie Mellon University in Mechanical Engineering<br/>
+Conducting research at the [MetaMobility Lab](https://metamobility.cmu.edu/)
 
 What I'm Working On
 ------
-1. Thick-origami actuation with **Hyundai Motor Company** for deployable structures
-1. Robotics that combines geometry and intelligence
-1. RL-based control for robot locomotion
+1. Human simulations for post-stroke patients
+1. RL-based control for locomotion
 
 Most Recent Project
 ------
@@ -28,6 +27,8 @@ My path to robotics was not linear. Early experimental work on hydrogen combusti
 
 This insight led me to reinforcement learning and robotics at DYROS and STAR Lab, where I found my focus on systems that exploit their physical structure—from bipedal locomotion to deployable origami mechanisms—at the intersection of geometry, control, and learning.
 
+At Carnegie Mellon's MetaMobility Lab, I now apply that perspective to human movement, from simulating post-stroke patients to controlling hip exoskeletons.
+
 
 My Vision
 ------
@@ -39,6 +40,6 @@ I build my simulations in **Isaac Gym** and **MuJoCo**, prototype in **Fusion360
 
 Next Steps
 ------
-I'm currently applying to graduate programs in **robotics and mechanical engineering**, especially in fields related to **locomotion** or **origami-based design**.
+During my master's, I'm developing **reinforcement-learning-based human simulations** to build digital twins of post-stroke patients, and researching **hip exoskeleton control** to enhance locomotion performance in able-bodied users.
 
 If you’re working on similar topics or just want to talk about robots, feel free to reach out.
